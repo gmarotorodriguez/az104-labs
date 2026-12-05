@@ -15,5 +15,6 @@ Laboratorios prácticos de preparación del examen Microsoft AZ-104 (Azure Admin
 | 07 | [Conectividad entre sitios](07-conectividad-sitios) | Tres VNets en dos regiones, peering regional y global, Network Watcher, Ejecutar comando y ruta personalizada (UDR) |
 | 08 | [Rutas y NVA](08-rutas-nva) | Tabla de rutas con UDR hacia una NVA en la DMZ, reenvío IP en NIC y Linux, traceroute y enrutamiento asimétrico |
 | 09 | [Blob Storage](09-blob-storage) | Cuenta RA-GRS, contenedor con acceso anónimo (nivel Blob), soft delete de blobs y contenedores, y versionado |
+| 10 | [Manage Azure Storage](10-manage-storage) | Firewall por IP y VNet (service endpoint), lifecycle, contenedor inmutable, user delegation SAS y Azure Files |
 
 Repositorio en curso: añado laboratorios a medida que avanzo en el temario.
