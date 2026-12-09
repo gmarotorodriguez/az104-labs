@@ -17,5 +17,6 @@ Laboratorios prácticos de preparación del examen Microsoft AZ-104 (Azure Admin
 | 09 | [Blob Storage](09-blob-storage) | Cuenta RA-GRS, contenedor con acceso anónimo (nivel Blob), soft delete de blobs y contenedores, y versionado |
 | 10 | [Manage Azure Storage](10-manage-storage) | Firewall por IP y VNet (service endpoint), lifecycle, contenedor inmutable, user delegation SAS y Azure Files |
 | 11 | [VM Linux y SSH](11-vm-portal) | VM Ubuntu desde el portal, tamaños restringidos en la suscripción, clave SSH y conexión desde PowerShell |
+| 12 | [Web Apps](12-web-apps) | App Service PHP en Linux, ranura de staging, despliegue desde Git externo, swap y escalado automático |
 
 Repositorio en curso: añado laboratorios a medida que avanzo en el temario.
