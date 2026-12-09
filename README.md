@@ -16,5 +16,6 @@ Laboratorios prácticos de preparación del examen Microsoft AZ-104 (Azure Admin
 | 08 | [Rutas y NVA](08-rutas-nva) | Tabla de rutas con UDR hacia una NVA en la DMZ, reenvío IP en NIC y Linux, traceroute y enrutamiento asimétrico |
 | 09 | [Blob Storage](09-blob-storage) | Cuenta RA-GRS, contenedor con acceso anónimo (nivel Blob), soft delete de blobs y contenedores, y versionado |
 | 10 | [Manage Azure Storage](10-manage-storage) | Firewall por IP y VNet (service endpoint), lifecycle, contenedor inmutable, user delegation SAS y Azure Files |
+| 11 | [VM Linux y SSH](11-vm-portal) | VM Ubuntu desde el portal, tamaños restringidos en la suscripción, clave SSH y conexión desde PowerShell |
 
 Repositorio en curso: añado laboratorios a medida que avanzo en el temario.
