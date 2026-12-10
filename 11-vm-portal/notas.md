@@ -2,7 +2,7 @@
 
 **Escenario:** crear una VM Ubuntu desde Azure Portal, conectarse por SSH con clave pública y comprobar su configuración desde dentro.
 
-**Región:** `spaincentral`. **Tamaño:** `Standard_B2s_v2` (2 vCPU, 8 GB). **Coste:** céntimos (se borró al terminar). **Duración:** ~10 min.
+**Región:** `spaincentral`. **Tamaño:** `Standard_B2s_v2` (2 vCPU, 8 GB). **Coste:** céntimos (se borró al terminar).
 
 ## Qué se ha hecho
 

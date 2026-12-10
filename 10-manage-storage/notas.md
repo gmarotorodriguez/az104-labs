@@ -2,7 +2,7 @@
 
 **Escenario:** cuenta de almacenamiento privada y protegida: firewall, ciclo de vida, contenedor inmutable, acceso temporal con SAS, Azure Files y acceso restringido a una VNet.
 
-**Región:** `switzerlandnorth` (pareja `switzerlandwest`) para RA-GRS. **Coste:** céntimos. **Duración:** ~70 min.
+**Región:** `switzerlandnorth` (pareja `switzerlandwest`) para RA-GRS. **Coste:** céntimos.
 
 ## Qué se ha hecho
 
@@ -73,6 +73,3 @@
 
 - Un service endpoint se activa **por subred y por servicio**; se pueden permitir varias subredes y VNets en el firewall de la cuenta.
 
-## Obsoleto
-- ⚠️ *Azure AD* → **Microsoft Entra ID**.
-- ⚠️ *Public access level* → **anonymous access level**.

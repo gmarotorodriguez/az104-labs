@@ -18,5 +18,7 @@ Laboratorios prácticos de preparación del examen Microsoft AZ-104 (Azure Admin
 | 10 | [Manage Azure Storage](10-manage-storage) | Firewall por IP y VNet (service endpoint), lifecycle, contenedor inmutable, user delegation SAS y Azure Files |
 | 11 | [VM Linux y SSH](11-vm-portal) | VM Ubuntu desde el portal, tamaños restringidos en la suscripción, clave SSH y conexión desde PowerShell |
 | 12 | [Web Apps](12-web-apps) | App Service PHP en Linux, ranura de staging, despliegue desde Git externo, swap y escalado automático |
+| 13 | [Container Instances](13-container-instances) | ACI con imagen pública de MCR, DNS name label, comprobación por FQDN y logs del contenedor |
+| 14 | [Container Apps](14-container-apps) | Container App serverless con entorno, ingress HTTPS y réplicas, comparativa ACI / Container Apps / App Service / AKS |
 
 Repositorio en curso: añado laboratorios a medida que avanzo en el temario.

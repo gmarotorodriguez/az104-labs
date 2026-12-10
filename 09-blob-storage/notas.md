@@ -4,7 +4,7 @@
 
 **Región:** `switzerlandnorth` (emparejada con `switzerlandwest`), necesaria para RA-GRS. Las regiones sin pareja (como Spain Central) no ofrecen GRS.
 
-**Coste:** céntimos. Duración: ~30 min.
+**Coste:** céntimos.
 
 ## Qué se ha hecho
 
@@ -72,7 +72,3 @@ Otros: `.file.` (Azure Files), `.queue.`, `.table.`, `.dfs.` (Data Lake Gen2).
 | **Append** | Solo añadir al final → logs. |
 | **Page** | Lectura/escritura aleatoria → discos de VM. |
 
-## Obsoleto
-- ⚠️ *Azure Active Directory (Azure AD)* → **Microsoft Entra ID** (la CLI aún muestra el nombre antiguo).
-- ⚠️ *Public access level* → **anonymous access**.
-- ⚠️ *GPv1 (Storage)* → **StorageV2 (GPv2)**.
